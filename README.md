@@ -1,4 +1,4 @@
-# نظام إدارة الشركة
+# شركة taqnor
 
 ## تركيبه على حساب جديد
 1. أنشئ مشروع Supabase جديد وفارغ، وفعّل "Grant API access to new tables automatically".
